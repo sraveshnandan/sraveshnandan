@@ -8,17 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" alt="Banner" width="100%" />
 
-## 🧠 My Focus Areas
-- Artificial Intelligence & Agentic AI
-- Cybersecurity & Secure Software Engineering
-- AI Agent Orchestration & Automation
-- Full-Stack Development
-- Cloud Computing & DevOps
-- Scalable System Architecture
-- Open-Source Development
-- Model Context Protocol (MCP)
-- SaaS & Product Engineering
-- Technology Entrepreneurship
+
 
 
 
